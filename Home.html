@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Art Center - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="Community Art Center Logo" class="logo">
+                <div class="title-container">
+                    <h1>Community Art Center</h1>
+                    <p class="tagline">Where Creativity and Community Meet</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="portfolio.html">Exhibitions & Classes</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Welcome to Our Creative Space</h2>
+                <p>A hub for artists, learners, and art enthusiasts in our community since 2008.</p>
+                <a href="portfolio.html" class="btn">Explore Our Programs</a>
+            </div>
+        </section>
+
+        <!-- Brief history section -->
+        <section class="content-section">
+            <div class="container">
+                <h2>Our History</h2>
+                <p>The Community Art Center was founded in 2008 by a group of local artists who wanted to create a space where everyone could explore their creativity. What started as a small studio with just two classes has grown into a vibrant community hub with over 50 annual exhibitions and hundreds of classes for all ages.</p>
+                
+                <p>Today, we host over 5,000 visitors each year and work with more than 200 local artists. Our center has become a cornerstone of the local arts scene, fostering talent and bringing people together through creative expression.</p>
+            </div>
+        </section>
+
+        <!-- Mission statement section -->
+        <section class="mission-section">
+            <div class="container">
+                <h2>Our Mission</h2>
+                <div class="mission-statement">
+                    <p><strong>To make art accessible to everyone in our community</strong> by providing affordable classes, showcasing diverse artistic expressions, and creating opportunities for creative growth and connection.</p>
+                    
+                    <p>We believe that art has the power to transform individuals and communities. Through our programs, we aim to nurture creativity, build artistic skills, and foster an inclusive environment where all voices can be heard and celebrated.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured upcoming event -->
+        <section class="content-section">
+            <div class="container">
+                <h2>Featured Upcoming Event</h2>
+                <article class="featured-event">
+                    <div class="event-image">
+                        <img src="images/event.jpg" alt="Annual Community Art Show">
+                    </div>
+                    <div class="event-details">
+                        <h3>Annual Community Art Show</h3>
+                        <p class="event-date"><i class="far fa-calendar-alt"></i> June 15-30, 2026</p>
+                        <p>Join us for our premier event of the year! The Annual Community Art Show features works from over 100 local artists across all mediums. This year's theme is "<strong>Connections</strong>" - exploring how we relate to each other and our environment through art.</p>
+                        <p>Special events include artist talks, live demonstrations, and hands-on workshops for all ages. Opening night on June 15th will feature live music and refreshments. Admission is free, with optional donations supporting our youth art programs.</p>
+                        <a href="contact.html" class="btn">Register to Attend</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Community Art Center</h3>
+                <p>123 Creative Avenue<br>Artville, AV 12345</p>
+                <p>Open Tuesday-Sunday, 10am-6pm</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Exhibitions & Classes</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p>Subscribe to our newsletter for updates</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Art Center. All rights reserved. | S1 2026 WEB201 Assignment 1</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script for navigation active state
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

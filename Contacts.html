@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Art Center - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="Community Art Center Logo" class="logo">
+                <div class="title-container">
+                    <h1>Community Art Center</h1>
+                    <p class="tagline">Where Creativity and Community Meet</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Exhibitions & Classes</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contact intro -->
+        <section class="contact-intro">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p>Have questions about our exhibitions, classes, or events? We'd love to hear from you! Fill out the form below or visit us during our open hours.</p>
+            </div>
+        </section>
+
+        <!-- Contact form and info -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-container">
+                    <!-- Contact form -->
+                    <div class="contact-form-container">
+                        <h3>Send Us a Message</h3>
+                        <form id="contact-form" action="#" method="post">
+                            <div class="form-group">
+                                <label for="full-name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="full-name" name="full-name" required placeholder="Enter your full name" maxlength="100">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required placeholder="Enter your email address" maxlength="100">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject <span class="required">*</span></label>
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="registration">Class Registration</option>
+                                    <option value="exhibition">Exhibition Proposal</option>
+                                    <option value="volunteering">Volunteering</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" required placeholder="Type your message here..." maxlength="1000" rows="6"></textarea>
+                                <div class="char-count"><span id="char-count">0</span>/1000 characters</div>
+                            </div>
+                            
+                            <button type="submit" class="btn submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact information -->
+                    <div class="contact-info">
+                        <h3>Visit Us</h3>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Creative Avenue<br>Artville, AV 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Tuesday - Sunday: 10am - 6pm<br>Monday: Closed</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>(123) 456-7890</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@communityartcenter.org</p>
+                            </div>
+                        </div>
+                        
+                        <div class="map-placeholder">
+                            <div class="map-image">
+                                <i class="fas fa-map"></i>
+                                <p>Map to Our Location</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>How do I register for a class?</h3>
+                        <p>You can register for classes by filling out our contact form and selecting "Class Registration" as the subject, or by visiting us in person during opening hours.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Are materials provided for art classes?</h3>
+                        <p>Basic materials are provided for most beginner classes. For advanced classes, a material list will be provided upon registration.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Can I submit my artwork for an exhibition?</h3>
+                        <p>Yes! We accept exhibition proposals year-round. Select "Exhibition Proposal" in the contact form to submit your portfolio for consideration.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you offer scholarships or discounts?</h3>
+                        <p>We offer need-based scholarships for our classes. Please contact us for more information about eligibility and application process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Community Art Center</h3>
+                <p>123 Creative Avenue<br>Artville, AV 12345</p>
+                <p>Open Tuesday-Sunday, 10am-6pm</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Exhibitions & Classes</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p>Subscribe to our newsletter for updates</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Art Center. All rights reserved. | S1 2026 WEB201 Assignment 1</p>
+        </div>
+    </footer>
+
+    <script>
+        // Character count for message field
+        document.addEventListener('DOMContentLoaded', function() {
+            const messageField = document.getElementById('message');
+            const charCount = document.getElementById('char-count');
+            
+            messageField.addEventListener('input', function() {
+                charCount.textContent = this.value.length;
+            });
+            
+            // Form submission handler
+            const contactForm = document.getElementById('contact-form');
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simple validation
+                const name = document.getElementById('full-name').value;
+                const email = document.getElementById('email').value;
+                const subject = document.getElementById('subject').value;
+                const message = document.getElementById('message').value;
+                
+                if (name && email && subject && message) {
+                    alert('Thank you for your message! We will respond within 2 business days.');
+                    contactForm.reset();
+                    charCount.textContent = '0';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
